@@ -1,0 +1,15 @@
+series,folder,n_docs,mode,runs,median_ms,q1_ms,q3_ms,min_ms,max_ms,speedup
+repetitive,repetitive_10,10,baseline,10,9.796,9.568,10.169,8.858,11.312,
+repetitive,repetitive_10,10,indexed,10,5.396,5.176,5.565,5.041,6.124,1.815
+repetitive,repetitive_25,25,baseline,10,19.909,19.33,20.431,18.953,27.884,
+repetitive,repetitive_25,25,indexed,10,9.568,9.387,10.454,9.221,11.53,2.081
+sample,sample_1,1,baseline,10,2.537,2.396,2.72,2.295,3.609,
+sample,sample_1,1,indexed,10,3.188,2.567,3.724,2.386,4.581,0.796
+sample,sample_5,5,baseline,10,3.685,3.345,4.009,3.04,4.923,
+sample,sample_5,5,indexed,10,2.536,2.378,2.792,2.312,3.425,1.453
+synthetic,synthetic_10,10,baseline,10,5.569,5.111,5.807,4.79,6.202,
+synthetic,synthetic_10,10,indexed,10,3.524,3.055,3.971,2.657,4.389,1.58
+synthetic,synthetic_25,25,baseline,10,9.625,9.043,11.153,8.53,14.488,
+synthetic,synthetic_25,25,indexed,10,4.32,4.214,4.469,3.636,6.357,2.228
+synthetic,synthetic_50,50,baseline,10,16.901,15.709,19.488,14.779,22.439,
+synthetic,synthetic_50,50,indexed,10,4.37,4.047,4.753,3.898,7.711,3.868

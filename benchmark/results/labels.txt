@@ -1,0 +1,10 @@
+baseline
+dataset         mode      planted  found missed extra  recall
+synthetic_10    baseline        6      6      0     0  100.0%
+synthetic_25    baseline       27     27      0     0  100.0%
+synthetic_50    baseline       60     60      0     0  100.0%
+indexed
+dataset         mode      planted  found missed extra  recall
+synthetic_10    indexed         6      6      0     0  100.0%
+synthetic_25    indexed        27     27      0     0  100.0%
+synthetic_50    indexed        60     60      0     0  100.0%

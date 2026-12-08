@@ -1,0 +1,9 @@
+{
+  "exe": "sentence_detector",
+  "runs_per_mode": 10,
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "",
+  "python": "3.12.16",
+  "note": "Source 9cb5228c36874b1a2f9059ab565f985e912ded39; seed 2026; g++ -std=c++17 -O2",
+  "date": "2026-12-08 19:01:13"
+}
